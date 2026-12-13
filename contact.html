@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore ways to contact Patience Ventura.">
+    <meta name="author" content="Patience Ventura">
+
+    <title>Contact Me | Patience Ventura</title>
+
+    <!-- Link to CSS files -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/layout.css">
+</head>
+
+<body>
+
+    <!-- Header section -->
+    <header class="site-header">
+
+        <div class="header-content">
+
+        <!-- Decorative image on the left -->
+        <img src="images/flower1.png"
+             alt="decorative flowers"
+             class="header-decoration">
+
+        <!-- Name and description -->
+        <div class="header-text">
+            <h1>Patience Ventura</h1>
+            <p class="header-tagline">
+                Math Educator <span>&bull;</span>
+                Aspiring Data Scientist
+            </p>
+        </div>
+
+        <!-- Decorative image on the right -->
+        <img src="images/flower2.png"
+             alt="decorative flowers"
+             class="header-decoration">
+        </div>
+
+        <!-- Navigation menu -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="teaching.html">Teaching</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- Main content -->
+    <main>
+
+        <!-- Contact section -->
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <p>
+                Get in touch! Feel free to reach out through email or connect with me on my professional platforms.
+            </p>
+
+
+            <!-- Contact information -->
+            <div class="contact-card">
+
+                <!-- Contact information list -->
+                <ul class="contact-list">
+
+                    <li>
+                        <strong>Email:</strong>
+                        <a href="mailto:patience.ventura@gmail.com">
+                            patience.ventura@gmail.com
+                        </a>
+                    </li>
+
+                    <li>
+                        <strong>LinkedIn:</strong>
+                        <a href="https://linkedin.com/in/venturapatience"
+                           target="_blank" rel="noopener noreferrer">
+                            linkedin.com/in/venturapatience
+                        </a>
+                    </li>
+
+                    <li>
+                        <strong>GitHub:</strong>
+                        <a href="https://github.com/venturapatience"
+                           target="_blank" rel="noopener noreferrer">
+                            github.com/venturapatience
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- PROJECT 2 - TUTORIAL 7: WEB FORM -->
+            <section id="contact-form">
+                <h2>Let's Connect!</h2>
+                <p>Whether it's a speaking invitation, a question about machine learning, a professional
+                opportunity, or simply something interesting you'd like to share, I'd love to hear from you.</p>
+
+                <!-- PROJECT 2 - TUTORIAL 7: FORM WITH MULTIPLE FIELDSETS -->
+                <form>
+                    <fieldset>
+                        <legend>Contact Information</legend>
+
+                        <!-- PROJECT 2 - TUTORIAL 7: TEXT INPUT WITH VALIDATION -->
+                        <label for="full-name">Full Name:</label>
+                        <input
+                            type="text"
+                            id="full-name"
+                            name="full-name"
+                            placeholder="Enter your full name"
+                            minlength="2"
+                            maxlength="50"
+                            pattern="[A-Za-z][A-Za-z' -]{1,49}"
+                            title="Enter a name containing 2 to 50 letters."
+                            required>
+
+                        <!-- PROJECT 2 - TUTORIAL 7: EMAIL INPUT AND MOBILE KEYBOARD TYPE -->
+                        <label for="email">Email Address:</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="name@example.com"
+                            inputmode="email"
+                            maxlength="100"
+                            required>
+
+                        <!-- PROJECT 2 - TUTORIAL 7: TELEPHONE INPUT WITH PATTERN -->
+                        <label for="phone">Phone Number:</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="XXX-XXX-XXXX"
+                            inputmode="numeric"
+                            minlength="10"
+                            maxlength="10"
+                            pattern="[0-9]{10}"
+                            title="Enter exactly 10 digits.">
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Inquiry Details</legend>
+
+                        <!-- PROJECT 2 - TUTORIAL 7: SELECTION LIST -->
+                        <label for="inquiry-type">What would you like to discuss?</label>
+
+                        <select id="inquiry-type" name="inquiry-type" required>
+                            <option value="">-- Select an inquiry type --</option>
+                            <option value="career">Career or Job Opportunity</option>
+                            <option value="research">Research Collaboration</option>
+                            <option value="data">Data Analytics</option>
+                            <option value="technology">IT and Technology</option>
+                            <option value="teaching">Math Tutoring or Teaching</option>
+                            <option value="other">Other</option>
+                        </select>
+
+                        <!-- PROJECT 2 - TUTORIAL 7: DATE AND TIME INPUT -->
+                        <label for="preferred-date">Preferred Date and Time:</label>
+
+                        <input
+                            type="datetime-local"
+                            id="preferred-date"
+                            name="preferred-date">
+
+                        <!-- PROJECT 2 - TUTORIAL 7: RADIO BUTTONS -->
+                        <p>Preferred Contact Method:</p>
+
+                        <input type="radio" id="contact-email"
+                            name="contact-method" value="email" required>
+                        <label for="contact-email">Email</label>
+
+                        <input type="radio" id="contact-phone"
+                            name="contact-method" value="phone">
+                        <label for="contact-phone">Phone</label>
+
+                        <input type="radio" id="contact-video"
+                            name="contact-method" value="video">
+                        <label for="contact-video">Video Call</label>
+
+                        <!-- PROJECT 2 - TUTORIAL 7: NUMBER SPINNER -->
+                        <label for="meeting-duration">
+                            Preferred Meeting Duration (minutes):
+                        </label>
+
+                        <input
+                            type="number"
+                            id="meeting-duration"
+                            name="meeting-duration"
+                            min="15"
+                            max="60"
+                            step="15"
+                            value="30">
+
+                        <!-- PROJECT 2 - TUTORIAL 7: RANGE SLIDER -->
+                        <label for="urgency">How soon would you like to connect?</label>
+
+                        <input
+                            type="range"
+                            id="urgency"
+                            name="urgency"
+                            min="1"
+                            max="5"
+                            value="3"
+                            step="1">
+
+                        <p>1 = Flexible | 5 = As soon as possible</p>
+
+                        <!-- PROJECT 2 - TUTORIAL 7: CHECKBOXES -->
+                        <p>Topics of Interest (Select All That Apply):</p>
+
+                        <input type="checkbox" id="data-analytics"
+                            name="topics" value="data-analytics">
+                        <label for="data-analytics">Data Analytics</label>
+
+                        <input type="checkbox" id="machine-learning"
+                            name="topics" value="machine-learning">
+                        <label for="machine-learning">Machine Learning and Research</label>
+
+                        <input type="checkbox" id="it-technology"
+                            name="topics" value="it-technology">
+                        <label for="it-technology">IT and Technology</label>
+
+                        <input type="checkbox" id="math-education"
+                            name="topics" value="math-education">
+                        <label for="math-education">Math Education</label>
+
+                        <!-- PROJECT 2 - TUTORIAL 7: DATALIST AND INPUT -->
+                        <label for="referral-source">How did you hear about my portfolio?</label>
+
+                        <input
+                            type="text"
+                            id="referral-source"
+                            name="referral-source"
+                            list="referral-options"
+                            placeholder="Choose or enter a source">
+
+                        <datalist id="referral-options">
+                            <option value="LinkedIn">
+                            <option value="GitHub">
+                            <option value="Central Piedmont Community College">
+                            <option value="UNC Charlotte">
+                            <option value="Personal Referral">
+                            <option value="Other">
+                        </datalist>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Your Message</legend>
+
+                        <!-- PROJECT 2 - TUTORIAL 7: TEXTAREA WITH VALIDATION -->
+                        <label for="message">Your Message:</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            cols="50"
+                            minlength="10"
+                            maxlength="500"
+                            placeholder="Tell me a little about your inquiry..."
+                            required></textarea>
+
+                        <!-- PROJECT 2 - TUTORIAL 7: SUBMIT AND RESET BUTTONS -->
+                        <button type="submit">Submit Inquiry</button>
+
+                        <button type="reset">Clear Form</button>
+
+                    </fieldset>
+                </form>
+            </section>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- Footer section -->
+    <footer>
+        <!-- PROJECT 2 - TUTORIAL 9: CURRENT DATE AND TIME -->
+        <p id="current-date-time" class="footer-date-time">
+            Loading current date and time...
+        </p>
+
+        <!-- PROJECT 2 - TUTORIAL 9: JAVASCRIPT ALERT -->
+        <button type="button" id="welcome-button">
+            Say Hello!
+        </button>
+
+        <!-- PROJECT 2 - TUTORIAL 9: DELAYED MESSAGE -->
+        <button type="button" id="delayed-message-button">
+            Show a Message
+        </button>
+
+        <p id="delayed-message" aria-live="polite"></p>
+
+        <p>&copy; 2026 Patience Ventura</p>
+        <p>Built with HTML &amp; CSS</p>
+    </footer>
+
+    <!-- PROJECT 2 - TUTORIAL 9: CURRENT DATE AND TIME FUNCTION -->
+
+    <script>
+        function updateClock() {
+            const currentDate = new Date();
+
+            const dateOptions = {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            };
+
+            const formattedDate = currentDate.toLocaleDateString(
+                "en-US", dateOptions
+            );
+
+            const formattedTime = currentDate.toLocaleTimeString("en-US");
+
+            document.getElementById("current-date-time").textContent =
+                formattedDate + " | " + formattedTime;
+        }
+
+        // Call the function immediately
+        updateClock();
+
+        // Update the clock every second
+        setInterval(updateClock, 1000);
+
+        // PROJECT 2 - TUTORIAL 9: JAVASCRIPT ALERT
+
+        document.getElementById("welcome-button").addEventListener("click", function() {
+            alert("Hello! Thank you for visiting my portfolio. I hope you enjoy exploring my work!");
+        });
+
+        // PROJECT 2 - TUTORIAL 9: DELAYED COMMAND
+
+        document.getElementById("delayed-message-button").addEventListener("click", function() {
+
+            document.getElementById("delayed-message").textContent =
+                "Please wait...";
+
+            setTimeout(function() {
+                document.getElementById("delayed-message").textContent =
+                    "Thanks for stopping by! Feel free to explore my projects.";
+            }, 2000);
+
+        });
+    </script>
+
+</body>
+
+</html>
